@@ -1,0 +1,12 @@
+torch==2.1.0
+transformers==4.34.0
+pymilvus==2.3.0
+langchain==0.1.0
+langgraph==0.0.20
+langchain-openai==0.0.5
+deepeval==0.21.0
+ragas==0.1.0
+datasets==2.14.5
+python-dotenv==1.0.0
+nest_asyncio==1.5.8
+pytest==7.4.3
